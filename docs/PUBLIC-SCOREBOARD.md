@@ -2,7 +2,7 @@
 
 The scorekeeper can copy its Leaderboards tab (overall leaderboard, event leaderboards, and
 each listed run's scorecard) to the event guide website, so anyone can follow the standings
-on their phone at https://muisyle-svg.github.io/garage-games-guide/scoreboard/.
+on their phone at https://garagegames.org/scoreboard/.
 
 ## How it works
 
@@ -43,10 +43,14 @@ Optional settings in the same file (defaults shown):
   "repository": "muisyle-svg/garage-games-guide",
   "branch": "live-scores",
   "path": "scores.json",
-  "siteUrl": "https://muisyle-svg.github.io/garage-games-guide/scoreboard/",
+  "siteUrl": "https://garagegames.org/scoreboard/",
   "minimumSecondsBetweenUploads": 60
 }
 ```
+
+If your `public-scoreboard.json` still has the old `siteUrl`
+(`https://muisyle-svg.github.io/garage-games-guide/scoreboard/`), change it or remove the line:
+the old address still redirects, but the link in the app should point at garagegames.org.
 
 Set `"enabled": false` to stop publishing (for example while testing with made-up runs).
 Practice runs published by mistake disappear from the website as soon as they are deleted
