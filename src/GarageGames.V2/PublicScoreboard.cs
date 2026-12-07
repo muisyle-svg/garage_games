@@ -54,7 +54,7 @@ public sealed class PublicScoreboardSettings
     public string Repository { get; set; } = "muisyle-svg/garage-games-guide";
     public string Branch { get; set; } = "live-scores";
     public string Path { get; set; } = "scores.json";
-    public string SiteUrl { get; set; } = "https://muisyle-svg.github.io/garage-games-guide/scoreboard/";
+    public string SiteUrl { get; set; } = "https://garagegames.org/scoreboard/";
     public int MinimumSecondsBetweenUploads { get; set; } = 60;
 }
 
